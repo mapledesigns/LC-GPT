@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "leaving-cert-gpt",
+  "main": "server.ts",
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "leaving-cert-db",
+      "database_id": "YOUR_D1_DATABASE_ID"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "DOCUMENTS_BUCKET",
+      "bucket_name": "leaving-cert-documents"
+    }
+  ],
+  "vectorize": [
+    {
+      "binding": "VECTORIZE_INDEX",
+      "index_name": "leaving-cert-vectors"
+    }
+  ],
+  "vars": {
+    "AI_PROVIDER": "cloudflare",
+    "WORKERS_AI_MODEL": "@cf/meta/llama-3.1-8b-instruct",
+    "EMBEDDING_MODEL": "@cf/baai/bge-small-en-v1.5",
+    "DAILY_AI_REQUEST_LIMIT": "25"
+  }
+}

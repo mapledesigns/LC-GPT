@@ -1,0 +1,6 @@
+{
+  "name": "Leaving Cert GPT",
+  "description": "An open-source AI tutor tailored for Irish Leaving Certificate students featuring multi-provider AI support (Cloudflare Workers AI & Ollama), D1 persistence, and curriculum-aligned RAG.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
